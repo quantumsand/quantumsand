@@ -9617,7 +9617,8 @@ class QuantumsandLive
       "system/samba-mounter",
       "system/systemdgenie",
       "system/kio-snapshot",
-      "utilities/kwi"
+      "utilities/kwi",
+      "libraries/kemoji"
     ]
 
     @git_repos_ffmpeg_org = [
