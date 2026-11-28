@@ -6643,7 +6643,8 @@ class QuantumsandLive
       "lddubeau/xml-conformance-suite",
       "brauliobo/zensmu",
       "idanarye/bevy-yoleck",
-      "libpinyin/libpinyin"
+      "libpinyin/libpinyin",
+      "ibus/ibus"
     ]
 
     @git_repos_github_lfs = [
