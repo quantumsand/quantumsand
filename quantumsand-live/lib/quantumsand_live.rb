@@ -6642,7 +6642,8 @@ class QuantumsandLive
       "evanw/decorator-tests",
       "lddubeau/xml-conformance-suite",
       "brauliobo/zensmu",
-      "idanarye/bevy-yoleck"
+      "idanarye/bevy-yoleck",
+      "libpinyin/libpinyin"
     ]
 
     @git_repos_github_lfs = [
