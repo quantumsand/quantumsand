@@ -8920,7 +8920,8 @@ class QuantumsandLive
       "ckruse/Gitte",
       "spade-lang/spade",
       "ptesarik/libkdumpfile",
-      "libreboot/lbmk"
+      "libreboot/lbmk",
+      "chewing/libchewing"
     ]
 
     @git_repos_kde_invent = [
