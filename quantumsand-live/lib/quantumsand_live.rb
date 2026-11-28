@@ -6645,7 +6645,8 @@ class QuantumsandLive
       "idanarye/bevy-yoleck",
       "libpinyin/libpinyin",
       "ibus/ibus",
-      "libpinyin/ibus-libpinyin"
+      "libpinyin/ibus-libpinyin",
+      "libpinyin/trainer"
     ]
 
     @git_repos_github_lfs = [
