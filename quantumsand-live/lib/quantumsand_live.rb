@@ -6644,7 +6644,8 @@ class QuantumsandLive
       "brauliobo/zensmu",
       "idanarye/bevy-yoleck",
       "libpinyin/libpinyin",
-      "ibus/ibus"
+      "ibus/ibus",
+      "libpinyin/ibus-libpinyin"
     ]
 
     @git_repos_github_lfs = [
