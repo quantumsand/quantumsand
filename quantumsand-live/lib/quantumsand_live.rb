@@ -6657,7 +6657,8 @@ class QuantumsandLive
       "trifectatechfoundation/teach-rs",
       "traefik/yaegi",
       "jespino/gopgext",
-      "jespino/gokm"
+      "jespino/gokm",
+      "hajimehoshi/ekuma"
     ]
 
     @git_repos_github_lfs = [
