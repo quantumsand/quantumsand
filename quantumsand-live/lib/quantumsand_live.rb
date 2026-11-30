@@ -6648,7 +6648,8 @@ class QuantumsandLive
       "libpinyin/ibus-libpinyin",
       "libpinyin/trainer",
       "libhangul/libhangul",
-      "libhangul/ibus-hangul"
+      "libhangul/ibus-hangul",
+      "sporkmonger/addressable"
     ]
 
     @git_repos_github_lfs = [
