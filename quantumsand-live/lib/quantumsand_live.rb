@@ -6667,7 +6667,8 @@ class QuantumsandLive
       "herdrdev/herdr-layout-examples",
       "odvcencio/gotreesitter",
       "dunglas/mercure",
-      "NodePassProject/nodepass"
+      "NodePassProject/nodepass",
+      "quic-go/quic-go"
     ]
 
     @git_repos_github_lfs = [
