@@ -6682,7 +6682,8 @@ class QuantumsandLive
       "vcarl/sashay",
       "flyfish-dev/file-viewer",
       "flyfish-dev/file-viewer-react",
-      "flyfish-dev/file-viewer-web"
+      "flyfish-dev/file-viewer-web",
+      "zserge/jsmn"
     ]
 
     @git_repos_github_lfs = [
