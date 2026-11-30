@@ -6669,7 +6669,8 @@ class QuantumsandLive
       "dunglas/mercure",
       "NodePassProject/nodepass",
       "quic-go/quic-go",
-      "quic-go/webtransport-go"
+      "quic-go/webtransport-go",
+      "quic-go/docs"
     ]
 
     @git_repos_github_lfs = [
