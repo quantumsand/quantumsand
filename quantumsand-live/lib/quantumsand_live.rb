@@ -6668,7 +6668,8 @@ class QuantumsandLive
       "odvcencio/gotreesitter",
       "dunglas/mercure",
       "NodePassProject/nodepass",
-      "quic-go/quic-go"
+      "quic-go/quic-go",
+      "quic-go/webtransport-go"
     ]
 
     @git_repos_github_lfs = [
