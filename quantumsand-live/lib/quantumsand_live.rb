@@ -6663,7 +6663,8 @@ class QuantumsandLive
       "charmbracelet/bubbletea",
       "herdrdev/herdr",
       "herdrdev/herdr-app",
-      "herdrdev/herdr-core"
+      "herdrdev/herdr-core",
+      "herdrdev/herdr-layout-examples"
     ]
 
     @git_repos_github_lfs = [
