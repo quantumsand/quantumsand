@@ -6653,7 +6653,8 @@ class QuantumsandLive
       "yaroslav/kino",
       "liufengyun/hashdiff",
       "trifectatechfoundation/bzip2-rs",
-      "OpenLEADR/openleadr-rs"
+      "OpenLEADR/openleadr-rs",
+      "trifectatechfoundation/teach-rs"
     ]
 
     @git_repos_github_lfs = [
