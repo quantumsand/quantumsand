@@ -6679,7 +6679,8 @@ class QuantumsandLive
       "oapi-codegen/oapi-codegen",
       "expr-lang/expr",
       "joshwcomeau/button-sounds",
-      "vcarl/sashay"
+      "vcarl/sashay",
+      "flyfish-dev/file-viewer"
     ]
 
     @git_repos_github_lfs = [
