@@ -6684,7 +6684,8 @@ class QuantumsandLive
       "flyfish-dev/file-viewer-react",
       "flyfish-dev/file-viewer-web",
       "zserge/jsmn",
-      "mlightcad/libredwg-web"
+      "mlightcad/libredwg-web",
+      "libredwg/libredwg"
     ]
 
     @git_repos_github_lfs = [
