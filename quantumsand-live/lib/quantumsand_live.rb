@@ -6676,7 +6676,8 @@ class QuantumsandLive
       "qpackers/qifs",
       "quic-go/qpack",
       "quic-go/go-ossfuzz-seeds",
-      "oapi-codegen/oapi-codegen"
+      "oapi-codegen/oapi-codegen",
+      "expr-lang/expr"
     ]
 
     @git_repos_github_lfs = [
