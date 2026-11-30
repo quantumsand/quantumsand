@@ -6671,7 +6671,8 @@ class QuantumsandLive
       "quic-go/quic-go",
       "quic-go/webtransport-go",
       "quic-go/docs",
-      "quic-go/masque-go"
+      "quic-go/masque-go",
+      "quic-go/connect-ip-go"
     ]
 
     @git_repos_github_lfs = [
