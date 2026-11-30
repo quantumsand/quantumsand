@@ -6678,7 +6678,8 @@ class QuantumsandLive
       "quic-go/go-ossfuzz-seeds",
       "oapi-codegen/oapi-codegen",
       "expr-lang/expr",
-      "joshwcomeau/button-sounds"
+      "joshwcomeau/button-sounds",
+      "vcarl/sashay"
     ]
 
     @git_repos_github_lfs = [
