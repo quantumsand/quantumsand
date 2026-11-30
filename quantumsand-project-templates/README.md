@@ -92,6 +92,7 @@ This will include:
 * Abjad (Python API for building LilyPond files and generating PDFs of musical notation)
 * TorchGeo (datasets, samplers, transforms and pre-trained models for geospatial data)
 * asobi (creative coding gem for making geometric pictures and looping animations in Ruby)
+* valkey-go (Golang Valkey client)
 
 More to follow.
 
@@ -106,7 +107,7 @@ More to follow.
 | Python           | Requests         | valkey-py | TODO              | pytest                       |
 | C++              | TODO             | TODO      | TODO              | Qt Test/GoogleTest           |
 | Qml/JavaScript   | TODO             | TODO      | TODO              | Qt Quick Test                |
-| Go               | TODO             | TODO      | TODO              | TODO                         |
+| Go               | TODO             | valkey-go | TODO              | TODO                         |
 
 
 ## Steps to reproduce the dependency installation
