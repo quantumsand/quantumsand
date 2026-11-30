@@ -6658,7 +6658,8 @@ class QuantumsandLive
       "traefik/yaegi",
       "jespino/gopgext",
       "jespino/gokm",
-      "hajimehoshi/ekuma"
+      "hajimehoshi/ekuma",
+      "fillmore-labs/errortype"
     ]
 
     @git_repos_github_lfs = [
