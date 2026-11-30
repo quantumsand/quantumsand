@@ -6655,7 +6655,8 @@ class QuantumsandLive
       "trifectatechfoundation/bzip2-rs",
       "OpenLEADR/openleadr-rs",
       "trifectatechfoundation/teach-rs",
-      "traefik/yaegi"
+      "traefik/yaegi",
+      "jespino/gopgext"
     ]
 
     @git_repos_github_lfs = [
