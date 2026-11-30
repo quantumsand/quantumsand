@@ -6662,7 +6662,8 @@ class QuantumsandLive
       "fillmore-labs/errortype",
       "charmbracelet/bubbletea",
       "herdrdev/herdr",
-      "herdrdev/herdr-app"
+      "herdrdev/herdr-app",
+      "herdrdev/herdr-core"
     ]
 
     @git_repos_github_lfs = [
