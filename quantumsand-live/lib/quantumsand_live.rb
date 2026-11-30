@@ -6650,7 +6650,8 @@ class QuantumsandLive
       "libhangul/libhangul",
       "libhangul/ibus-hangul",
       "sporkmonger/addressable",
-      "yaroslav/kino"
+      "yaroslav/kino",
+      "liufengyun/hashdiff"
     ]
 
     @git_repos_github_lfs = [
