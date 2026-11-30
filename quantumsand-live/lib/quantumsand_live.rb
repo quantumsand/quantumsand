@@ -6681,7 +6681,8 @@ class QuantumsandLive
       "joshwcomeau/button-sounds",
       "vcarl/sashay",
       "flyfish-dev/file-viewer",
-      "flyfish-dev/file-viewer-react"
+      "flyfish-dev/file-viewer-react",
+      "flyfish-dev/file-viewer-web"
     ]
 
     @git_repos_github_lfs = [
