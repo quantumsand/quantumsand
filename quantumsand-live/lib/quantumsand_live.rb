@@ -6651,7 +6651,8 @@ class QuantumsandLive
       "libhangul/ibus-hangul",
       "sporkmonger/addressable",
       "yaroslav/kino",
-      "liufengyun/hashdiff"
+      "liufengyun/hashdiff",
+      "trifectatechfoundation/bzip2-rs"
     ]
 
     @git_repos_github_lfs = [
