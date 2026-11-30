@@ -6674,7 +6674,8 @@ class QuantumsandLive
       "quic-go/masque-go",
       "quic-go/connect-ip-go",
       "qpackers/qifs",
-      "quic-go/qpack"
+      "quic-go/qpack",
+      "quic-go/go-ossfuzz-seeds"
     ]
 
     @git_repos_github_lfs = [
