@@ -6652,7 +6652,8 @@ class QuantumsandLive
       "sporkmonger/addressable",
       "yaroslav/kino",
       "liufengyun/hashdiff",
-      "trifectatechfoundation/bzip2-rs"
+      "trifectatechfoundation/bzip2-rs",
+      "OpenLEADR/openleadr-rs"
     ]
 
     @git_repos_github_lfs = [
