@@ -6665,7 +6665,8 @@ class QuantumsandLive
       "herdrdev/herdr-app",
       "herdrdev/herdr-core",
       "herdrdev/herdr-layout-examples",
-      "odvcencio/gotreesitter"
+      "odvcencio/gotreesitter",
+      "dunglas/mercure"
     ]
 
     @git_repos_github_lfs = [
