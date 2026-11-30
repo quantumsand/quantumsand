@@ -6659,7 +6659,8 @@ class QuantumsandLive
       "jespino/gopgext",
       "jespino/gokm",
       "hajimehoshi/ekuma",
-      "fillmore-labs/errortype"
+      "fillmore-labs/errortype",
+      "charmbracelet/bubbletea"
     ]
 
     @git_repos_github_lfs = [
