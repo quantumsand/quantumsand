@@ -6687,7 +6687,8 @@ class QuantumsandLive
       "mlightcad/libredwg-web",
       "libredwg/libredwg",
       "mlightcad/shx-parser",
-      "flyfish-dev/cad-viewer"
+      "flyfish-dev/cad-viewer",
+      "flyfish-dev/dwf-viewer"
     ]
 
     @git_repos_github_lfs = [
