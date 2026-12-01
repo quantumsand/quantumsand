@@ -7338,7 +7338,8 @@ class QuantumsandLive
       "linux/kernel/git/bpf/bpf-next",
       "libs/libtrace/libtraceevent",
       "utils/util-linux/util-linux",
-      "utils/mdadm/mdadm"
+      "utils/mdadm/mdadm",
+      "linux/kernel/git/netdev/net-next"
     ]
 
     @git_repos_isc_org_gitlab = [
