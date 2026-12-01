@@ -6688,7 +6688,8 @@ class QuantumsandLive
       "libredwg/libredwg",
       "mlightcad/shx-parser",
       "flyfish-dev/cad-viewer",
-      "flyfish-dev/dwf-viewer"
+      "flyfish-dev/dwf-viewer",
+      "pop-os/cosmic-sound-theme"
     ]
 
     @git_repos_github_lfs = [
