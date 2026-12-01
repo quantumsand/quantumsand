@@ -46,6 +46,7 @@ import Peers from "./pages/Peers/Peers"
 import AudioDictionary from "./pages/AudioDictionary/AudioDictionary";
 import Calendar from "./pages/Calendar/Calendar";
 import Engraving from "./pages/Engraving/Engraving";
+import Diary from "./pages/Diary/Diary";
 
 const mathsSlides = [
     {
@@ -149,6 +150,7 @@ function App() {
             <Route path="peers" element={<Peers />} />
             <Route path="calendar" element={<Calendar />} />
             <Route path="engraving" element={<Engraving />} />
+            <Route path="diary" element={<Diary />} />
             <Route path="*" element={<NoPage />} />
           </Route>
         </Routes>
