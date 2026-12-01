@@ -6689,7 +6689,8 @@ class QuantumsandLive
       "mlightcad/shx-parser",
       "flyfish-dev/cad-viewer",
       "flyfish-dev/dwf-viewer",
-      "pop-os/cosmic-sound-theme"
+      "pop-os/cosmic-sound-theme",
+      "NVIDIA/nvidia-linux-utils"
     ]
 
     @git_repos_github_lfs = [
