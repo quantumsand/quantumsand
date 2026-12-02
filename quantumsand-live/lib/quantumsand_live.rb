@@ -6721,7 +6721,8 @@ class QuantumsandLive
       "dmtcp/dmtcp",
       "mpickpt/mana",
       "mcminickpt/mcmini",
-      "pq-code-package/mlkem-native"
+      "pq-code-package/mlkem-native",
+      "microsoft/rustls-symcrypt"
     ]
 
     @git_repos_github_lfs = [
