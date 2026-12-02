@@ -6720,7 +6720,8 @@ class QuantumsandLive
       "camlp5/camlp5",
       "dmtcp/dmtcp",
       "mpickpt/mana",
-      "mcminickpt/mcmini"
+      "mcminickpt/mcmini",
+      "pq-code-package/mlkem-native"
     ]
 
     @git_repos_github_lfs = [
