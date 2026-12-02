@@ -6704,7 +6704,8 @@ class QuantumsandLive
       "erikbrinkman/d3-dag",
       "posva/pinia-colada",
       "WebReflection/flatted",
-      "visgl/luma.gl"
+      "visgl/luma.gl",
+      "awslabs/s2n-bignum"
     ]
 
     @git_repos_github_lfs = [
