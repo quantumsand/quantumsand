@@ -6692,7 +6692,8 @@ class QuantumsandLive
       "pop-os/cosmic-sound-theme",
       "NVIDIA/nvidia-linux-utils",
       "web-infra-dev/rslib",
-      "cypress-io/cypress-documentation"
+      "cypress-io/cypress-documentation",
+      "nrwl/nx"
     ]
 
     @git_repos_github_lfs = [
