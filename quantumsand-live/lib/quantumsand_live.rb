@@ -6697,7 +6697,8 @@ class QuantumsandLive
       "github/hotkey",
       "baseballyama/rsvelte",
       "Leaflet/Leaflet.markercluster",
-      "ghybs/Leaflet.FeatureGroup.SubGroup"
+      "ghybs/Leaflet.FeatureGroup.SubGroup",
+      "ghybs/Leaflet.MarkerCluster.LayerSupport"
     ]
 
     @git_repos_github_lfs = [
