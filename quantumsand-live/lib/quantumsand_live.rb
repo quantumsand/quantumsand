@@ -6709,7 +6709,8 @@ class QuantumsandLive
       "ctz/graviola",
       "ctz/cavp",
       "jrh13/hol-light",
-      "microsoft/SymCrypt"
+      "microsoft/SymCrypt",
+      "smuellerDD/jitterentropy-library"
     ]
 
     @git_repos_github_lfs = [
