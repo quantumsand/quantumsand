@@ -6700,7 +6700,8 @@ class QuantumsandLive
       "ghybs/Leaflet.FeatureGroup.SubGroup",
       "ghybs/Leaflet.MarkerCluster.LayerSupport",
       "ghybs/Leaflet.MarkerCluster.Freezable",
-      "adammertel/Leaflet.MarkerCluster.PlacementStrategies"
+      "adammertel/Leaflet.MarkerCluster.PlacementStrategies",
+      "erikbrinkman/d3-dag"
     ]
 
     @git_repos_github_lfs = [
