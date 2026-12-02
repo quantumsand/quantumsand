@@ -6703,7 +6703,8 @@ class QuantumsandLive
       "adammertel/Leaflet.MarkerCluster.PlacementStrategies",
       "erikbrinkman/d3-dag",
       "posva/pinia-colada",
-      "WebReflection/flatted"
+      "WebReflection/flatted",
+      "visgl/luma.gl"
     ]
 
     @git_repos_github_lfs = [
