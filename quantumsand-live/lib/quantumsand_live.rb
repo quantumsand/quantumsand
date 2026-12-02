@@ -6691,7 +6691,8 @@ class QuantumsandLive
       "flyfish-dev/dwf-viewer",
       "pop-os/cosmic-sound-theme",
       "NVIDIA/nvidia-linux-utils",
-      "web-infra-dev/rslib"
+      "web-infra-dev/rslib",
+      "cypress-io/cypress-documentation"
     ]
 
     @git_repos_github_lfs = [
