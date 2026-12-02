@@ -6718,7 +6718,8 @@ class QuantumsandLive
       "janestreet/zarith_stubs_js",
       "peterolson/BigInteger.js",
       "camlp5/camlp5",
-      "dmtcp/dmtcp"
+      "dmtcp/dmtcp",
+      "mpickpt/mana"
     ]
 
     @git_repos_github_lfs = [
