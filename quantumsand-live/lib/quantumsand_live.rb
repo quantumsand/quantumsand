@@ -6708,7 +6708,8 @@ class QuantumsandLive
       "awslabs/s2n-bignum",
       "ctz/graviola",
       "ctz/cavp",
-      "jrh13/hol-light"
+      "jrh13/hol-light",
+      "microsoft/SymCrypt"
     ]
 
     @git_repos_github_lfs = [
