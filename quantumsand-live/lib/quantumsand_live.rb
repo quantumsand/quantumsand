@@ -6707,7 +6707,8 @@ class QuantumsandLive
       "visgl/luma.gl",
       "awslabs/s2n-bignum",
       "ctz/graviola",
-      "ctz/cavp"
+      "ctz/cavp",
+      "jrh13/hol-light"
     ]
 
     @git_repos_github_lfs = [
