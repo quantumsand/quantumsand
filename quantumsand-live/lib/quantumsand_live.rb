@@ -6714,7 +6714,8 @@ class QuantumsandLive
       "smuellerDD/acvpparser",
       "ocaml/num",
       "ocaml/Zarith",
-      "ocsigen/js_of_ocaml"
+      "ocsigen/js_of_ocaml",
+      "janestreet/zarith_stubs_js"
     ]
 
     @git_repos_github_lfs = [
