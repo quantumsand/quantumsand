@@ -6713,7 +6713,8 @@ class QuantumsandLive
       "smuellerDD/jitterentropy-library",
       "smuellerDD/acvpparser",
       "ocaml/num",
-      "ocaml/Zarith"
+      "ocaml/Zarith",
+      "ocsigen/js_of_ocaml"
     ]
 
     @git_repos_github_lfs = [
