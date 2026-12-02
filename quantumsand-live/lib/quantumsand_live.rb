@@ -6695,7 +6695,8 @@ class QuantumsandLive
       "cypress-io/cypress-documentation",
       "nrwl/nx",
       "github/hotkey",
-      "baseballyama/rsvelte"
+      "baseballyama/rsvelte",
+      "Leaflet/Leaflet.markercluster"
     ]
 
     @git_repos_github_lfs = [
