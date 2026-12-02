@@ -6694,7 +6694,8 @@ class QuantumsandLive
       "web-infra-dev/rslib",
       "cypress-io/cypress-documentation",
       "nrwl/nx",
-      "github/hotkey"
+      "github/hotkey",
+      "baseballyama/rsvelte"
     ]
 
     @git_repos_github_lfs = [
