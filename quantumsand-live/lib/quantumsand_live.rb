@@ -6702,7 +6702,8 @@ class QuantumsandLive
       "ghybs/Leaflet.MarkerCluster.Freezable",
       "adammertel/Leaflet.MarkerCluster.PlacementStrategies",
       "erikbrinkman/d3-dag",
-      "posva/pinia-colada"
+      "posva/pinia-colada",
+      "WebReflection/flatted"
     ]
 
     @git_repos_github_lfs = [
