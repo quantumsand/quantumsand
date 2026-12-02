@@ -6690,7 +6690,8 @@ class QuantumsandLive
       "flyfish-dev/cad-viewer",
       "flyfish-dev/dwf-viewer",
       "pop-os/cosmic-sound-theme",
-      "NVIDIA/nvidia-linux-utils"
+      "NVIDIA/nvidia-linux-utils",
+      "web-infra-dev/rslib"
     ]
 
     @git_repos_github_lfs = [
