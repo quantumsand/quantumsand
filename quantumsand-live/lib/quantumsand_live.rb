@@ -6698,7 +6698,8 @@ class QuantumsandLive
       "baseballyama/rsvelte",
       "Leaflet/Leaflet.markercluster",
       "ghybs/Leaflet.FeatureGroup.SubGroup",
-      "ghybs/Leaflet.MarkerCluster.LayerSupport"
+      "ghybs/Leaflet.MarkerCluster.LayerSupport",
+      "ghybs/Leaflet.MarkerCluster.Freezable"
     ]
 
     @git_repos_github_lfs = [
