@@ -6716,7 +6716,8 @@ class QuantumsandLive
       "ocaml/Zarith",
       "ocsigen/js_of_ocaml",
       "janestreet/zarith_stubs_js",
-      "peterolson/BigInteger.js"
+      "peterolson/BigInteger.js",
+      "camlp5/camlp5"
     ]
 
     @git_repos_github_lfs = [
