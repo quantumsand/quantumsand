@@ -6722,7 +6722,8 @@ class QuantumsandLive
       "mpickpt/mana",
       "mcminickpt/mcmini",
       "pq-code-package/mlkem-native",
-      "microsoft/rustls-symcrypt"
+      "microsoft/rustls-symcrypt",
+      "KokaKiwi/rust-hex"
     ]
 
     @git_repos_github_lfs = [
