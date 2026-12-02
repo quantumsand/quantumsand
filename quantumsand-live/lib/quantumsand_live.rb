@@ -6693,7 +6693,8 @@ class QuantumsandLive
       "NVIDIA/nvidia-linux-utils",
       "web-infra-dev/rslib",
       "cypress-io/cypress-documentation",
-      "nrwl/nx"
+      "nrwl/nx",
+      "github/hotkey"
     ]
 
     @git_repos_github_lfs = [
