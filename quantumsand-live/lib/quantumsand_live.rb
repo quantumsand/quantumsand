@@ -6711,7 +6711,8 @@ class QuantumsandLive
       "jrh13/hol-light",
       "microsoft/SymCrypt",
       "smuellerDD/jitterentropy-library",
-      "smuellerDD/acvpparser"
+      "smuellerDD/acvpparser",
+      "ocaml/num"
     ]
 
     @git_repos_github_lfs = [
