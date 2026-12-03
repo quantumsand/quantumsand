@@ -6725,7 +6725,8 @@ class QuantumsandLive
       "microsoft/rustls-symcrypt",
       "KokaKiwi/rust-hex",
       "dalibo/temboard",
-      "ClickHouse/pg_clickhouse"
+      "ClickHouse/pg_clickhouse",
+      "ClickHouse/pg-clickhouse-c"
     ]
 
     @git_repos_github_lfs = [
