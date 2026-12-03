@@ -6727,7 +6727,8 @@ class QuantumsandLive
       "dalibo/temboard",
       "ClickHouse/pg_clickhouse",
       "ClickHouse/pg-clickhouse-c",
-      "ClickHouse/clickhouse-c"
+      "ClickHouse/clickhouse-c",
+      "percona/pg_stat_monitor"
     ]
 
     @git_repos_github_lfs = [
