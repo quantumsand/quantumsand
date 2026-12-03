@@ -6726,7 +6726,8 @@ class QuantumsandLive
       "KokaKiwi/rust-hex",
       "dalibo/temboard",
       "ClickHouse/pg_clickhouse",
-      "ClickHouse/pg-clickhouse-c"
+      "ClickHouse/pg-clickhouse-c",
+      "ClickHouse/clickhouse-c"
     ]
 
     @git_repos_github_lfs = [
