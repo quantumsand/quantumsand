@@ -6724,7 +6724,8 @@ class QuantumsandLive
       "pq-code-package/mlkem-native",
       "microsoft/rustls-symcrypt",
       "KokaKiwi/rust-hex",
-      "dalibo/temboard"
+      "dalibo/temboard",
+      "ClickHouse/pg_clickhouse"
     ]
 
     @git_repos_github_lfs = [
