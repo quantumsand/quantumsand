@@ -6723,7 +6723,8 @@ class QuantumsandLive
       "mcminickpt/mcmini",
       "pq-code-package/mlkem-native",
       "microsoft/rustls-symcrypt",
-      "KokaKiwi/rust-hex"
+      "KokaKiwi/rust-hex",
+      "dalibo/temboard"
     ]
 
     @git_repos_github_lfs = [
