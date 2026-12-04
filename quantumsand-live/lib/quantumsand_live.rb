@@ -6730,7 +6730,8 @@ class QuantumsandLive
       "ClickHouse/clickhouse-c",
       "percona/pg_stat_monitor",
       "arches/table_print",
-      "tj/terminal-table"
+      "tj/terminal-table",
+      "salsify/goldiloader"
     ]
 
     @git_repos_github_lfs = [
