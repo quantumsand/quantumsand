@@ -6732,7 +6732,8 @@ class QuantumsandLive
       "arches/table_print",
       "tj/terminal-table",
       "salsify/goldiloader",
-      "memcached/memcached"
+      "memcached/memcached",
+      "petergoldstein/dalli"
     ]
 
     @git_repos_github_lfs = [
