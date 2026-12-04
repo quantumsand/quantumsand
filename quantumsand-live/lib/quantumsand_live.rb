@@ -6729,7 +6729,8 @@ class QuantumsandLive
       "ClickHouse/pg-clickhouse-c",
       "ClickHouse/clickhouse-c",
       "percona/pg_stat_monitor",
-      "arches/table_print"
+      "arches/table_print",
+      "tj/terminal-table"
     ]
 
     @git_repos_github_lfs = [
