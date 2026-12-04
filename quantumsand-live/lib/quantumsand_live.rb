@@ -10246,7 +10246,8 @@ class QuantumsandLive
       "sys-fs/squashfs-tools",
       "app-cdr/cdrtools",
       "app-cdr/dvd+rw-tools",
-      "sys-fs/udftools"
+      "sys-fs/udftools",
+      "net-misc/memcached"
     ]
 
     QuantumsandLive::FormatDrive.drive_partitioning(sudo_password)
