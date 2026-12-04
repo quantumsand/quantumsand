@@ -6731,7 +6731,8 @@ class QuantumsandLive
       "percona/pg_stat_monitor",
       "arches/table_print",
       "tj/terminal-table",
-      "salsify/goldiloader"
+      "salsify/goldiloader",
+      "memcached/memcached"
     ]
 
     @git_repos_github_lfs = [
