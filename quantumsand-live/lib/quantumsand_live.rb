@@ -7219,7 +7219,8 @@ class QuantumsandLive
       "wine/wine",
       "wine/fontforge",
       "wine/vkd3d",
-      "wine/wine-gecko"
+      "wine/wine-gecko",
+      "wine/wine-staging"
     ]
 
     @git_repos_arm_com_gitlab = [
