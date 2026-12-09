@@ -8025,7 +8025,8 @@ class QuantumsandLive
       "drm/amdgpu/kernel",
       "drm/i915/kernel",
       "drm/rust/kernel",
-      "drm/xe/kernel"
+      "drm/xe/kernel",
+      "drm/igt-gpu-tools"
     ]
 
     @git_repos_xfce_gitlab = [
