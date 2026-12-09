@@ -7901,7 +7901,8 @@ class QuantumsandLive
       "TheZoq2/vatch",
       "cmocka/cmocka",
       "kernel-firmware/linux-firmware",
-      "leogx9r/ryzen_smu"
+      "leogx9r/ryzen_smu",
+      "kernel-firmware/drm-firmware"
     ]
 
     @git_repos_freedesktop_gitlab = [
