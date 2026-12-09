@@ -8022,7 +8022,8 @@ class QuantumsandLive
       "mpris/mpris-tester",
       "drm/msm",
       "drm/amdgpu/kernel",
-      "drm/i915/kernel"
+      "drm/i915/kernel",
+      "drm/rust/kernel"
     ]
 
     @git_repos_xfce_gitlab = [
