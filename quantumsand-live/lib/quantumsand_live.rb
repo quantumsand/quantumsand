@@ -8020,7 +8020,8 @@ class QuantumsandLive
       "emersion/grim",
       "mpris/mpris-spec",
       "mpris/mpris-tester",
-      "drm/msm"
+      "drm/msm",
+      "drm/amdgpu/kernel"
     ]
 
     @git_repos_xfce_gitlab = [
