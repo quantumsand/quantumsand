@@ -8030,7 +8030,8 @@ class QuantumsandLive
       "drm/intel-docs",
       "drm/kernel",
       "drm/maintainer-tools",
-      "drm/nouveau"
+      "drm/nouveau",
+      "drm/nova"
     ]
 
     @git_repos_xfce_gitlab = [
