@@ -8019,7 +8019,8 @@ class QuantumsandLive
       "emersion/chayang",
       "emersion/grim",
       "mpris/mpris-spec",
-      "mpris/mpris-tester"
+      "mpris/mpris-tester",
+      "drm/msm"
     ]
 
     @git_repos_xfce_gitlab = [
