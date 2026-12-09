@@ -6733,7 +6733,8 @@ class QuantumsandLive
       "tj/terminal-table",
       "salsify/goldiloader",
       "memcached/memcached",
-      "petergoldstein/dalli"
+      "petergoldstein/dalli",
+      "zed-industries/gpui"
     ]
 
     @git_repos_github_lfs = [
