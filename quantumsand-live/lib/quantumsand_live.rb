@@ -8028,7 +8028,8 @@ class QuantumsandLive
       "drm/xe/kernel",
       "drm/igt-gpu-tools",
       "drm/intel-docs",
-      "drm/kernel"
+      "drm/kernel",
+      "drm/maintainer-tools"
     ]
 
     @git_repos_xfce_gitlab = [
