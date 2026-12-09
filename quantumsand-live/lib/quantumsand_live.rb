@@ -8032,7 +8032,8 @@ class QuantumsandLive
       "drm/maintainer-tools",
       "drm/nouveau",
       "drm/nova",
-      "drm/tegra"
+      "drm/tegra",
+      "drm/tip"
     ]
 
     @git_repos_xfce_gitlab = [
