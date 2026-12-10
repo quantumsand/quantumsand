@@ -260,6 +260,15 @@ More to follow.
 - geospatial `:geometry`
 - data `:json`
 
+
+### Virtual Keyboard Layouts table
+
+- git_repo_name `:string`
+- git_hash_hex `:string`
+- qr_code `:string`
+- layout_name `:string`
+- layout_data `:json`
+
 ## TODO:
 
 * Ruby version
