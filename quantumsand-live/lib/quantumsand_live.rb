@@ -6736,7 +6736,8 @@ class QuantumsandLive
       "petergoldstein/dalli",
       "zed-industries/gpui",
       "hyperknot/openfreemap",
-      "hyperknot/openfreemap-styles"
+      "hyperknot/openfreemap-styles",
+      "AMD-Ecosystem/moat"
     ]
 
     @git_repos_github_lfs = [
