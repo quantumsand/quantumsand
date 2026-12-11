@@ -6734,7 +6734,8 @@ class QuantumsandLive
       "salsify/goldiloader",
       "memcached/memcached",
       "petergoldstein/dalli",
-      "zed-industries/gpui"
+      "zed-industries/gpui",
+      "hyperknot/openfreemap"
     ]
 
     @git_repos_github_lfs = [
