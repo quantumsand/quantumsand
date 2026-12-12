@@ -6742,7 +6742,8 @@ class QuantumsandLive
       "intel/tsnc",
       "bluez/bluetooth-next",
       "nordicsemi/bluetooth-numbers-database",
-      "bluez/bluer"
+      "bluez/bluer",
+      "hbldh/bleak"
     ]
 
     @git_repos_github_lfs = [
