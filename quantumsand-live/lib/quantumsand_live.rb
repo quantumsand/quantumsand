@@ -6749,7 +6749,8 @@ class QuantumsandLive
       "koverstreet/bcachefs-tools",
       "platomav/CPUMicrocodes",
       "platomav/MCExtractor",
-      "tartley/colorama"
+      "tartley/colorama",
+      "platomav/PLTable"
     ]
 
     @git_repos_github_lfs = [
