@@ -10277,7 +10277,8 @@ class QuantumsandLive
       "app-cdr/cdrtools",
       "app-cdr/dvd+rw-tools",
       "sys-fs/udftools",
-      "net-misc/memcached"
+      "net-misc/memcached",
+      "sys-fs/bcachefs-tools"
     ]
 
     QuantumsandLive::FormatDrive.drive_partitioning(sudo_password)
