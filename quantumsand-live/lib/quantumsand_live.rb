@@ -6747,7 +6747,8 @@ class QuantumsandLive
       "kevincar/bless",
       "bluez/pytest-bluezenv",
       "koverstreet/bcachefs-tools",
-      "platomav/CPUMicrocodes"
+      "platomav/CPUMicrocodes",
+      "platomav/MCExtractor"
     ]
 
     @git_repos_github_lfs = [
