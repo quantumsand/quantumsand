@@ -6739,7 +6739,8 @@ class QuantumsandLive
       "hyperknot/openfreemap-styles",
       "AMD-Ecosystem/moat",
       "Pantech-device-mainline-project/android_external_mesa",
-      "intel/tsnc"
+      "intel/tsnc",
+      "bluez/bluetooth-next"
     ]
 
     @git_repos_github_lfs = [
