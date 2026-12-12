@@ -10285,6 +10285,10 @@ class QuantumsandLive
       "sys-fs/bcachefs-tools"
     ]
 
+    gentoo_emerge_packages_x86_64_intel = [
+      "sys-firmware/intel-microcode"
+    ]
+
     QuantumsandLive::FormatDrive.drive_partitioning(sudo_password)
     QuantumsandLive::FormatDrive.drive_formatting(sudo_password)
 
