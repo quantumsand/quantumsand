@@ -6740,7 +6740,8 @@ class QuantumsandLive
       "AMD-Ecosystem/moat",
       "Pantech-device-mainline-project/android_external_mesa",
       "intel/tsnc",
-      "bluez/bluetooth-next"
+      "bluez/bluetooth-next",
+      "nordicsemi/bluetooth-numbers-database"
     ]
 
     @git_repos_github_lfs = [
