@@ -6745,7 +6745,8 @@ class QuantumsandLive
       "bluez/bluer",
       "hbldh/bleak",
       "kevincar/bless",
-      "bluez/pytest-bluezenv"
+      "bluez/pytest-bluezenv",
+      "koverstreet/bcachefs-tools"
     ]
 
     @git_repos_github_lfs = [
