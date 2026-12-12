@@ -6744,7 +6744,8 @@ class QuantumsandLive
       "nordicsemi/bluetooth-numbers-database",
       "bluez/bluer",
       "hbldh/bleak",
-      "kevincar/bless"
+      "kevincar/bless",
+      "bluez/pytest-bluezenv"
     ]
 
     @git_repos_github_lfs = [
