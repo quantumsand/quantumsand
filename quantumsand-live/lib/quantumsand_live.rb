@@ -6743,7 +6743,8 @@ class QuantumsandLive
       "bluez/bluetooth-next",
       "nordicsemi/bluetooth-numbers-database",
       "bluez/bluer",
-      "hbldh/bleak"
+      "hbldh/bleak",
+      "kevincar/bless"
     ]
 
     @git_repos_github_lfs = [
