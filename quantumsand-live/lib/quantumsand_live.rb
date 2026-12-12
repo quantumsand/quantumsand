@@ -6738,7 +6738,8 @@ class QuantumsandLive
       "hyperknot/openfreemap",
       "hyperknot/openfreemap-styles",
       "AMD-Ecosystem/moat",
-      "Pantech-device-mainline-project/android_external_mesa"
+      "Pantech-device-mainline-project/android_external_mesa",
+      "intel/tsnc"
     ]
 
     @git_repos_github_lfs = [
