@@ -6737,7 +6737,8 @@ class QuantumsandLive
       "zed-industries/gpui",
       "hyperknot/openfreemap",
       "hyperknot/openfreemap-styles",
-      "AMD-Ecosystem/moat"
+      "AMD-Ecosystem/moat",
+      "Pantech-device-mainline-project/android_external_mesa"
     ]
 
     @git_repos_github_lfs = [
