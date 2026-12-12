@@ -6741,7 +6741,8 @@ class QuantumsandLive
       "Pantech-device-mainline-project/android_external_mesa",
       "intel/tsnc",
       "bluez/bluetooth-next",
-      "nordicsemi/bluetooth-numbers-database"
+      "nordicsemi/bluetooth-numbers-database",
+      "bluez/bluer"
     ]
 
     @git_repos_github_lfs = [
