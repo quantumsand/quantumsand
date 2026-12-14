@@ -6750,7 +6750,8 @@ class QuantumsandLive
       "platomav/CPUMicrocodes",
       "platomav/MCExtractor",
       "tartley/colorama",
-      "platomav/PLTable"
+      "platomav/PLTable",
+      "storybookjs/web"
     ]
 
     @git_repos_github_lfs = [
