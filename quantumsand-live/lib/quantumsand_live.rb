@@ -6752,7 +6752,8 @@ class QuantumsandLive
       "tartley/colorama",
       "platomav/PLTable",
       "storybookjs/web",
-      "jchiatt/react-chaos"
+      "jchiatt/react-chaos",
+      "hyper-elements/hyper-elements"
     ]
 
     @git_repos_github_lfs = [
