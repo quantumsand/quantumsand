@@ -6751,7 +6751,8 @@ class QuantumsandLive
       "platomav/MCExtractor",
       "tartley/colorama",
       "platomav/PLTable",
-      "storybookjs/web"
+      "storybookjs/web",
+      "jchiatt/react-chaos"
     ]
 
     @git_repos_github_lfs = [
