@@ -6754,7 +6754,8 @@ class QuantumsandLive
       "storybookjs/web",
       "jchiatt/react-chaos",
       "hyper-elements/hyper-elements",
-      "reactchartjs/react-chartjs-2"
+      "reactchartjs/react-chartjs-2",
+      "chartjs/Chart.js"
     ]
 
     @git_repos_github_lfs = [
