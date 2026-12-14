@@ -1,5 +1,6 @@
-import React, { Component, useState, useEffect } from 'react'
-import Ticker from 'react-ticker'
+import React, { Component, useState, useEffect } from 'react';
+import Ticker from 'react-ticker';
+import Emoji from "react-emoji-render";
 
 import "./NarratorOverlay.css";
 
@@ -8,6 +9,17 @@ function rand(min, max) {
   var range = (max - min) + 1
   var randomNumber = Math.floor(Math.random() * range) + offset
   return randomNumber
+}
+
+function MyEmojiRenderer({ children, ...rest }) {
+  const options = {
+    baseUrl: "/emoji/twemoji/",
+    size: "",
+    protocol: "",
+    ext: "svg",
+  };
+
+  return <Emoji options={options} {...rest} />;
 }
 
 const quotes = [
@@ -144,10 +156,10 @@ export default function NarratorOverlay({ }) {
         {({ index }) => index === 0
           ? <h1>Loading... </h1>
           : [<h1 key="name" style={{color: "#ddf3f5", backgroundColor: "#FFFF00", fontSize: "34px", fontFamily: "Noto Sans"}}>
-                  <span key="japanese" style={{color: "#a6b1e1", fontFamily: "Noto Sans JP"}}>アンドリュー・ポッター</span> | 
-                  <span key="english" style={{color: "#a6b1e1"}}>🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁥󠁮󠁧󠁿🇨🇦 Andrew Potter 🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁥󠁮󠁧󠁿🇨🇦 </span> | 
-                  <span key="arabic" style={{color: "#a6b1e1", fontFamily: "Scheherazade"}}>يوسف عبد العليم بوتر</span> |
-              </h1>]
+              <span key="japanese" style={{color: "#a6b1e1", fontFamily: "Noto Sans JP"}}>{narrators.locales.ja_JP}</span> | 
+              <span key="english" style={{color: "#a6b1e1"}}><MyEmojiRenderer text={narrators.emojis} /> {narrators.locales.en_GB} <MyEmojiRenderer text={narrators.emojis} /></span> | 
+              <span key="arabic" style={{color: "#a6b1e1", fontFamily: "Scheherazade"}}>{narrators.locales.ar_SA}</span> |
+            </h1>]
         }
       </Ticker>
     </div>
