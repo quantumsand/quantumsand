@@ -6753,7 +6753,8 @@ class QuantumsandLive
       "platomav/PLTable",
       "storybookjs/web",
       "jchiatt/react-chaos",
-      "hyper-elements/hyper-elements"
+      "hyper-elements/hyper-elements",
+      "reactchartjs/react-chartjs-2"
     ]
 
     @git_repos_github_lfs = [
