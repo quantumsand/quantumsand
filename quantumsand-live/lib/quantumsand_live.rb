@@ -6757,7 +6757,8 @@ class QuantumsandLive
       "reactchartjs/react-chartjs-2",
       "chartjs/Chart.js",
       "omgovich/react-colorful",
-      "pmndrs/jotai"
+      "pmndrs/jotai",
+      "tommoor/react-emoji-render"
     ]
 
     @git_repos_github_lfs = [
