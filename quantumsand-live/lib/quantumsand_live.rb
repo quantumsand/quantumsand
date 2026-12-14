@@ -6756,7 +6756,8 @@ class QuantumsandLive
       "hyper-elements/hyper-elements",
       "reactchartjs/react-chartjs-2",
       "chartjs/Chart.js",
-      "omgovich/react-colorful"
+      "omgovich/react-colorful",
+      "pmndrs/jotai"
     ]
 
     @git_repos_github_lfs = [
