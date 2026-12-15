@@ -53,7 +53,8 @@ const narrators = {
     ja_JP: "アンドリュー・ポッター",
     ar_SA: "يوسف عبد العليم بوتر"
   },
-  emojis: "🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁥󠁮󠁧󠁿🇨🇦"
+  emojis: "🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁥󠁮󠁧󠁿🇨🇦",
+  separator: " | "
 }
 
 const ImageFromApi = () => {
@@ -124,7 +125,6 @@ const getImageFromApi = async (index) => {
   return img
 }
 
-
 export default function NarratorOverlay({ }) {
   return (
     <div className="narratorOverlay" style={{border: "5px solid black"}}>
@@ -156,9 +156,12 @@ export default function NarratorOverlay({ }) {
         {({ index }) => index === 0
           ? <h1>Loading... </h1>
           : [<h1 key="name" style={{color: "#ddf3f5", backgroundColor: "#FFFF00", fontSize: "34px", fontFamily: "Noto Sans"}}>
-              <span key="japanese" style={{color: "#a6b1e1", fontFamily: "Noto Sans JP"}}>{narrators.locales.ja_JP}</span> | 
-              <span key="english" style={{color: "#a6b1e1"}}><MyEmojiRenderer text={narrators.emojis} /> {narrators.locales.en_GB} <MyEmojiRenderer text={narrators.emojis} /></span> | 
-              <span key="arabic" style={{color: "#a6b1e1", fontFamily: "Scheherazade"}}>{narrators.locales.ar_SA}</span> |
+              <span key="japanese" style={{color: "#a6b1e1", fontFamily: "Noto Sans JP"}}>{narrators.locales.ja_JP}</span>
+              {narrators.separator}
+              <span key="english" style={{color: "#a6b1e1"}}><MyEmojiRenderer text={narrators.emojis} /> {narrators.locales.en_GB} <MyEmojiRenderer text={narrators.emojis} /></span>
+              {narrators.separator}
+              <span key="arabic" style={{color: "#a6b1e1", fontFamily: "Scheherazade"}}>{narrators.locales.ar_SA}</span>
+              {narrators.separator}
             </h1>]
         }
       </Ticker>
