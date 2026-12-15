@@ -57,7 +57,13 @@ const narrators = {
     ar_SA: "يوسف عبد العليم بوتر"
   },
   emojis: "🏴󠁧󠁢󠁳󠁣󠁴󠁿🏴󠁧󠁢󠁥󠁮󠁧󠁿🇨🇦",
-  separator: " | "
+  separator: " | ",
+  tickerStyle: {
+    color: "#ddf3f5",
+    backgroundColor: "#FFFF00",
+    fontSize: "34px",
+    fontFamily: "Noto Sans"
+  }
 }
 
 const ImageFromApi = () => {
@@ -158,7 +164,7 @@ export default function NarratorOverlay({ }) {
       >
         {({ index }) => index === 0
           ? <h1>Loading... </h1>
-          : [<h1 key="name" style={{color: "#ddf3f5", backgroundColor: "#FFFF00", fontSize: "34px", fontFamily: "Noto Sans"}}>
+          : [<h1 key="name" style={narrators.tickerStyle}>
               <span key="japanese" style={localeStyle.ja_JP}>{narrators.locales.ja_JP}</span>
               {narrators.separator}
               <span key="english" style={localeStyle.en_GB}><MyEmojiRenderer text={narrators.emojis} /> {narrators.locales.en_GB} <MyEmojiRenderer text={narrators.emojis} /></span>
