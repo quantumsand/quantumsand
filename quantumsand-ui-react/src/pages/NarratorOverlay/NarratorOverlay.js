@@ -32,16 +32,19 @@ const images = ["/wallpaper/beach.jpg",
                 "/wallpaper/snow.jpg",
                 "/wallpaper/colours.jpg"]
 
-const localeFonts = {
+const localeStyle = {
   en_GB: {
+    color: "#a6b1e1",
     fontFamily: "Noto Sans",
     fontSize: "34px"
   },
   ja_JP: {
+    color: "#a6b1e1",
     fontFamily: "Noto Sans JP",
     fontSize: "34px"
   },
   ar_SA: {
+    color: "#a6b1e1",
     fontFamily: "Scheherazade",
     fontSize: "34px"
   }
@@ -156,11 +159,11 @@ export default function NarratorOverlay({ }) {
         {({ index }) => index === 0
           ? <h1>Loading... </h1>
           : [<h1 key="name" style={{color: "#ddf3f5", backgroundColor: "#FFFF00", fontSize: "34px", fontFamily: "Noto Sans"}}>
-              <span key="japanese" style={{color: "#a6b1e1", fontFamily: "Noto Sans JP"}}>{narrators.locales.ja_JP}</span>
+              <span key="japanese" style={localeStyle.ja_JP}>{narrators.locales.ja_JP}</span>
               {narrators.separator}
-              <span key="english" style={{color: "#a6b1e1"}}><MyEmojiRenderer text={narrators.emojis} /> {narrators.locales.en_GB} <MyEmojiRenderer text={narrators.emojis} /></span>
+              <span key="english" style={localeStyle.en_GB}><MyEmojiRenderer text={narrators.emojis} /> {narrators.locales.en_GB} <MyEmojiRenderer text={narrators.emojis} /></span>
               {narrators.separator}
-              <span key="arabic" style={{color: "#a6b1e1", fontFamily: "Scheherazade"}}>{narrators.locales.ar_SA}</span>
+              <span key="arabic" style={localeStyle.ar_SA}>{narrators.locales.ar_SA}</span>
               {narrators.separator}
             </h1>]
         }
