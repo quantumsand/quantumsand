@@ -6759,7 +6759,8 @@ class QuantumsandLive
       "omgovich/react-colorful",
       "pmndrs/jotai",
       "tommoor/react-emoji-render",
-      "twitter/twemoji"
+      "twitter/twemoji",
+      "tsmetana/mpk3-settings"
     ]
 
     @git_repos_github_lfs = [
