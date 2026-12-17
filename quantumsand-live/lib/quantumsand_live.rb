@@ -6760,7 +6760,8 @@ class QuantumsandLive
       "pmndrs/jotai",
       "tommoor/react-emoji-render",
       "twitter/twemoji",
-      "tsmetana/mpk3-settings"
+      "tsmetana/mpk3-settings",
+      "VirtualBox/virtualbox"
     ]
 
     @git_repos_github_lfs = [
