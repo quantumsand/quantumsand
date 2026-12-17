@@ -202,6 +202,18 @@ More to follow.
 - data `:json`
 
 
+### Resources Geospatial Traces table
+
+- resource_id `:bigint`
+- geospatial_trace_id `:bigint`
+
+
+### Grains Geospatial Traces table
+
+- grain_id `:bigint`
+- geospatial_trace_id `:bigint`
+
+
 ### Surveys table
 
 - uuid `:uuid`
