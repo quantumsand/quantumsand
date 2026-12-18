@@ -6762,7 +6762,8 @@ class QuantumsandLive
       "twitter/twemoji",
       "tsmetana/mpk3-settings",
       "VirtualBox/virtualbox",
-      "VirtualBox/kbuild"
+      "VirtualBox/kbuild",
+      "intel/cryptography-primitives"
     ]
 
     @git_repos_github_lfs = [
