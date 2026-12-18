@@ -7418,7 +7418,8 @@ class QuantumsandLive
       "utils/mdadm/mdadm",
       "linux/kernel/git/netdev/net-next",
       "linux/kernel/git/kbuild/linux",
-      "network/wireless/iwd"
+      "network/wireless/iwd",
+      "linux/kernel/git/driver-core/driver-core"
     ]
 
     @git_repos_isc_org_gitlab = [
