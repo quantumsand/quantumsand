@@ -6763,7 +6763,8 @@ class QuantumsandLive
       "tsmetana/mpk3-settings",
       "VirtualBox/virtualbox",
       "VirtualBox/kbuild",
-      "intel/cryptography-primitives"
+      "intel/cryptography-primitives",
+      "slimbootloader/slimbootloader"
     ]
 
     @git_repos_github_lfs = [
