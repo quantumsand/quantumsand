@@ -6774,7 +6774,8 @@ class QuantumsandLive
       "docker/vscode-extension",
       "docker/docs",
       "AOMediaCodec/SVT-AV1",
-      "AOMediaCodec/avm"
+      "AOMediaCodec/avm",
+      "AOMediaCodec/SVT-AV2"
     ]
 
     @git_repos_github_lfs = [
