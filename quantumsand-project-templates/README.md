@@ -11,6 +11,7 @@ This will include:
 * Godot (C++ and GDScript game engine)
 * React (front-end JavaScript library)
 * Phoenix (web framework for Elixir)
+* Docker and Docker Compose
 * [PyTorch](/quantumsand-project-templates/quantumsand-project-templates-pytorch/)
 * [TensorFlow](/quantumsand-project-templates/quantumsand-project-templates-tensorflow/)
 * [pydicom](/quantumsand-project-templates/quantumsand-project-templates-pydicom/)
