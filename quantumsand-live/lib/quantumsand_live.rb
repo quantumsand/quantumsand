@@ -6773,7 +6773,8 @@ class QuantumsandLive
       "docker/docker-agent",
       "docker/vscode-extension",
       "docker/docs",
-      "AOMediaCodec/SVT-AV1"
+      "AOMediaCodec/SVT-AV1",
+      "AOMediaCodec/avm"
     ]
 
     @git_repos_github_lfs = [
@@ -7653,7 +7654,6 @@ class QuantumsandLive
       "graphviz/graphviz",
       "sortix/os-test",
       "AOMediaCodec/argon-streams",
-      "AOMediaCodec/avm",
       "AOMediaCodec/aom-testing",
       "samba-team/samba",
       "surfer-project/surfer",
