@@ -6767,7 +6767,8 @@ class QuantumsandLive
       "slimbootloader/slimbootloader",
       "totoshko88/RustConn",
       "PaddlePaddle/PaddleOCR",
-      "docker/cli"
+      "docker/cli",
+      "cpuguy83/go-md2man"
     ]
 
     @git_repos_github_lfs = [
