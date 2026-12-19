@@ -6769,7 +6769,8 @@ class QuantumsandLive
       "PaddlePaddle/PaddleOCR",
       "docker/cli",
       "cpuguy83/go-md2man",
-      "russross/blackfriday"
+      "russross/blackfriday",
+      "docker/docker-agent"
     ]
 
     @git_repos_github_lfs = [
