@@ -6922,7 +6922,8 @@ class QuantumsandLive
       "nasa-ibm-ai4science/NASA-IBM-Lunar-Foundation-Model",
       "ibm-nasa-geospatial/Prithvi-EO-1.0-100M",
       "ibm-esa-geospatial/TerraMind-1.0-tiny",
-      "made-with-clay/Clay"
+      "made-with-clay/Clay",
+      "PaddlePaddle/PaddleOCR-VL-1.8"
     ]
 
     @git_xet_hf_download_huggingface_co_dataset = [
