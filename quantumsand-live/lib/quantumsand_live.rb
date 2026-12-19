@@ -6771,7 +6771,8 @@ class QuantumsandLive
       "cpuguy83/go-md2man",
       "russross/blackfriday",
       "docker/docker-agent",
-      "docker/vscode-extension"
+      "docker/vscode-extension",
+      "docker/docs"
     ]
 
     @git_repos_github_lfs = [
