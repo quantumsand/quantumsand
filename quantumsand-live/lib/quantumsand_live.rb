@@ -6768,7 +6768,8 @@ class QuantumsandLive
       "totoshko88/RustConn",
       "PaddlePaddle/PaddleOCR",
       "docker/cli",
-      "cpuguy83/go-md2man"
+      "cpuguy83/go-md2man",
+      "russross/blackfriday"
     ]
 
     @git_repos_github_lfs = [
