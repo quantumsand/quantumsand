@@ -9021,7 +9021,8 @@ class QuantumsandLive
       "jpu/casilda",
       "tijder/girens",
       "cheywood/Pulp",
-      "GNOME/rfcs"
+      "GNOME/rfcs",
+      "haydn/mojitori"
     ]
 
     @git_repos_postgresql_org = [
