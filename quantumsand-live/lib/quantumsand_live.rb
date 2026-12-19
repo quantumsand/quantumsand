@@ -6772,7 +6772,8 @@ class QuantumsandLive
       "russross/blackfriday",
       "docker/docker-agent",
       "docker/vscode-extension",
-      "docker/docs"
+      "docker/docs",
+      "AOMediaCodec/SVT-AV1"
     ]
 
     @git_repos_github_lfs = [
@@ -7651,7 +7652,6 @@ class QuantumsandLive
       "depesz/pg_csv_loader",
       "graphviz/graphviz",
       "sortix/os-test",
-      "AOMediaCodec/SVT-AV1",
       "AOMediaCodec/argon-streams",
       "AOMediaCodec/avm",
       "AOMediaCodec/aom-testing",
