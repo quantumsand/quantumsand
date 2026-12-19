@@ -6765,7 +6765,8 @@ class QuantumsandLive
       "VirtualBox/kbuild",
       "intel/cryptography-primitives",
       "slimbootloader/slimbootloader",
-      "totoshko88/RustConn"
+      "totoshko88/RustConn",
+      "PaddlePaddle/PaddleOCR"
     ]
 
     @git_repos_github_lfs = [
