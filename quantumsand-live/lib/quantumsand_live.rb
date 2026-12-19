@@ -6766,7 +6766,8 @@ class QuantumsandLive
       "intel/cryptography-primitives",
       "slimbootloader/slimbootloader",
       "totoshko88/RustConn",
-      "PaddlePaddle/PaddleOCR"
+      "PaddlePaddle/PaddleOCR",
+      "docker/cli"
     ]
 
     @git_repos_github_lfs = [
