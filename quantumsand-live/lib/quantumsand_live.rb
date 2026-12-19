@@ -6770,7 +6770,8 @@ class QuantumsandLive
       "docker/cli",
       "cpuguy83/go-md2man",
       "russross/blackfriday",
-      "docker/docker-agent"
+      "docker/docker-agent",
+      "docker/vscode-extension"
     ]
 
     @git_repos_github_lfs = [
