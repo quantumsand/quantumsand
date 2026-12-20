@@ -9773,7 +9773,8 @@ class QuantumsandLive
       "system/systemdgenie",
       "system/kio-snapshot",
       "utilities/kwi",
-      "libraries/kemoji"
+      "libraries/kemoji",
+      "libraries/oxygen-labs"
     ]
 
     @git_repos_ffmpeg_org = [
