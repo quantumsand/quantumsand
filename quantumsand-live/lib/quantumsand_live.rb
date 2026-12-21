@@ -6776,7 +6776,8 @@ class QuantumsandLive
       "AOMediaCodec/SVT-AV1",
       "AOMediaCodec/avm",
       "AOMediaCodec/SVT-AV2",
-      "houz/libxcf"
+      "houz/libxcf",
+      "gpakosz/whereami"
     ]
 
     @git_repos_github_lfs = [
