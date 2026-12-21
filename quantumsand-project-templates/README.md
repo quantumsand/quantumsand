@@ -12,6 +12,7 @@ This will include:
 * React (front-end JavaScript library)
 * Phoenix (web framework for Elixir)
 * Docker and Docker Compose
+* Kubernetes (K8s)
 * [PyTorch](/quantumsand-project-templates/quantumsand-project-templates-pytorch/)
 * [TensorFlow](/quantumsand-project-templates/quantumsand-project-templates-tensorflow/)
 * [pydicom](/quantumsand-project-templates/quantumsand-project-templates-pydicom/)
