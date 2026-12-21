@@ -6775,7 +6775,8 @@ class QuantumsandLive
       "docker/docs",
       "AOMediaCodec/SVT-AV1",
       "AOMediaCodec/avm",
-      "AOMediaCodec/SVT-AV2"
+      "AOMediaCodec/SVT-AV2",
+      "houz/libxcf"
     ]
 
     @git_repos_github_lfs = [
