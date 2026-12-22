@@ -6783,7 +6783,8 @@ class QuantumsandLive
       "flannel-io/flannel",
       "coredns/coredns",
       "kubernetes-sigs/metrics-server",
-      "k3s-io/klipper-lb"
+      "k3s-io/klipper-lb",
+      "cloudnativelabs/kube-router"
     ]
 
     @git_repos_github_lfs = [
