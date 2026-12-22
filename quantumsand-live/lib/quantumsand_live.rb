@@ -6802,7 +6802,8 @@ class QuantumsandLive
       "Spinkoo/pyocto-map-anything",
       "wkentaro/octomap-python",
       "KhronosGroup/Vulkan-Samples",
-      "WebKit/MotionMark"
+      "WebKit/MotionMark",
+      "google/vrooom"
     ]
 
     @git_repos_github_lfs = [
