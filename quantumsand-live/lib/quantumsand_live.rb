@@ -6787,7 +6787,8 @@ class QuantumsandLive
       "cloudnativelabs/kube-router",
       "osrg/gobgp",
       "vishvananda/netlink",
-      "moby/ipvs"
+      "moby/ipvs",
+      "k3s-io/helm-controller"
     ]
 
     @git_repos_github_lfs = [
