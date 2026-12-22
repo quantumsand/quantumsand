@@ -6799,7 +6799,8 @@ class QuantumsandLive
       "heajungmin/OctoMap-RT",
       "Spinkoo/pyoctomapRT",
       "Spinkoo/pyoctomap",
-      "Spinkoo/pyocto-map-anything"
+      "Spinkoo/pyocto-map-anything",
+      "wkentaro/octomap-python"
     ]
 
     @git_repos_github_lfs = [
