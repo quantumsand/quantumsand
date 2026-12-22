@@ -6786,7 +6786,8 @@ class QuantumsandLive
       "k3s-io/klipper-lb",
       "cloudnativelabs/kube-router",
       "osrg/gobgp",
-      "vishvananda/netlink"
+      "vishvananda/netlink",
+      "moby/ipvs"
     ]
 
     @git_repos_github_lfs = [
