@@ -6793,7 +6793,8 @@ class QuantumsandLive
       "rancher/local-path-provisioner",
       "k3s-io/k3s-root",
       "KhronosGroup/vulkan-object",
-      "krh/vkcube"
+      "krh/vkcube",
+      "arm/ai-ml-sdk-vgf-library"
     ]
 
     @git_repos_github_lfs = [
