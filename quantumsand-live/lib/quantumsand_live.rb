@@ -6779,7 +6779,8 @@ class QuantumsandLive
       "houz/libxcf",
       "gpakosz/whereami",
       "k3s-io/k3s",
-      "containerd/containerd"
+      "containerd/containerd",
+      "flannel-io/flannel"
     ]
 
     @git_repos_github_lfs = [
