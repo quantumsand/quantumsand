@@ -6791,7 +6791,8 @@ class QuantumsandLive
       "k3s-io/helm-controller",
       "k3s-io/kine",
       "rancher/local-path-provisioner",
-      "k3s-io/k3s-root"
+      "k3s-io/k3s-root",
+      "KhronosGroup/vulkan-object"
     ]
 
     @git_repos_github_lfs = [
