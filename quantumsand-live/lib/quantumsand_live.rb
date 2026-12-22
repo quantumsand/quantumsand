@@ -6790,7 +6790,8 @@ class QuantumsandLive
       "moby/ipvs",
       "k3s-io/helm-controller",
       "k3s-io/kine",
-      "rancher/local-path-provisioner"
+      "rancher/local-path-provisioner",
+      "k3s-io/k3s-root"
     ]
 
     @git_repos_github_lfs = [
