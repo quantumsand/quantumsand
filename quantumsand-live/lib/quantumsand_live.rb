@@ -7963,7 +7963,8 @@ class QuantumsandLive
       "cmocka/cmocka",
       "kernel-firmware/linux-firmware",
       "leogx9r/ryzen_smu",
-      "kernel-firmware/drm-firmware"
+      "kernel-firmware/drm-firmware",
+      "buildroot.org/buildroot"
     ]
 
     @git_repos_freedesktop_gitlab = [
