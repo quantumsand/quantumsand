@@ -6789,7 +6789,8 @@ class QuantumsandLive
       "vishvananda/netlink",
       "moby/ipvs",
       "k3s-io/helm-controller",
-      "k3s-io/kine"
+      "k3s-io/kine",
+      "rancher/local-path-provisioner"
     ]
 
     @git_repos_github_lfs = [
