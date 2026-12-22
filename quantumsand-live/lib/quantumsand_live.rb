@@ -6795,7 +6795,8 @@ class QuantumsandLive
       "KhronosGroup/vulkan-object",
       "krh/vkcube",
       "arm/ai-ml-sdk-vgf-library",
-      "OctoMap/octomap"
+      "OctoMap/octomap",
+      "heajungmin/OctoMap-RT"
     ]
 
     @git_repos_github_lfs = [
