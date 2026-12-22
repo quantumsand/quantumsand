@@ -6784,7 +6784,8 @@ class QuantumsandLive
       "coredns/coredns",
       "kubernetes-sigs/metrics-server",
       "k3s-io/klipper-lb",
-      "cloudnativelabs/kube-router"
+      "cloudnativelabs/kube-router",
+      "osrg/gobgp"
     ]
 
     @git_repos_github_lfs = [
