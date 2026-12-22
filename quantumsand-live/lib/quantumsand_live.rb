@@ -6797,7 +6797,8 @@ class QuantumsandLive
       "arm/ai-ml-sdk-vgf-library",
       "OctoMap/octomap",
       "heajungmin/OctoMap-RT",
-      "Spinkoo/pyoctomapRT"
+      "Spinkoo/pyoctomapRT",
+      "Spinkoo/pyoctomap"
     ]
 
     @git_repos_github_lfs = [
