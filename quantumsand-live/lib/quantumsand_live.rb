@@ -6788,7 +6788,8 @@ class QuantumsandLive
       "osrg/gobgp",
       "vishvananda/netlink",
       "moby/ipvs",
-      "k3s-io/helm-controller"
+      "k3s-io/helm-controller",
+      "k3s-io/kine"
     ]
 
     @git_repos_github_lfs = [
