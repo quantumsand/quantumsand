@@ -6805,7 +6805,8 @@ class QuantumsandLive
       "WebKit/MotionMark",
       "google/vrooom",
       "nix-rust/nix",
-      "bytecodealliance/rustix"
+      "bytecodealliance/rustix",
+      "cap-std/cap-std"
     ]
 
     @git_repos_github_lfs = [
