@@ -6804,7 +6804,8 @@ class QuantumsandLive
       "KhronosGroup/Vulkan-Samples",
       "WebKit/MotionMark",
       "google/vrooom",
-      "nix-rust/nix"
+      "nix-rust/nix",
+      "bytecodealliance/rustix"
     ]
 
     @git_repos_github_lfs = [
