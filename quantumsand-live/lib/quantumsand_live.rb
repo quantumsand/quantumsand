@@ -6806,7 +6806,8 @@ class QuantumsandLive
       "google/vrooom",
       "nix-rust/nix",
       "bytecodealliance/rustix",
-      "cap-std/cap-std"
+      "cap-std/cap-std",
+      "lucab/memfd-rs"
     ]
 
     @git_repos_github_lfs = [
