@@ -6807,7 +6807,8 @@ class QuantumsandLive
       "nix-rust/nix",
       "bytecodealliance/rustix",
       "cap-std/cap-std",
-      "lucab/memfd-rs"
+      "lucab/memfd-rs",
+      "main--/rust-timerfd"
     ]
 
     @git_repos_github_lfs = [
