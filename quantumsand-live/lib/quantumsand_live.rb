@@ -6803,7 +6803,8 @@ class QuantumsandLive
       "wkentaro/octomap-python",
       "KhronosGroup/Vulkan-Samples",
       "WebKit/MotionMark",
-      "google/vrooom"
+      "google/vrooom",
+      "nix-rust/nix"
     ]
 
     @git_repos_github_lfs = [
