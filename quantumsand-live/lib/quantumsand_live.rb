@@ -6816,7 +6816,8 @@ class QuantumsandLive
       "DLR-RM/RAFCON",
       "DLR-RM/BlenderProc",
       "DLR-RM/rl-trained-agents",
-      "DLR-RM/rl-baselines3-zoo"
+      "DLR-RM/rl-baselines3-zoo",
+      "DLR-RM/3DObjectTracking"
     ]
 
     @git_repos_github_lfs = [
