@@ -6820,7 +6820,8 @@ class QuantumsandLive
       "DLR-RM/3DObjectTracking",
       "DLR-RM/AugmentedAutoencoder",
       "balancap/SSD-Tensorflow",
-      "fizyr/keras-retinanet"
+      "fizyr/keras-retinanet",
+      "fizyr/keras-retinanet-test-data"
     ]
 
     @git_repos_github_lfs = [
