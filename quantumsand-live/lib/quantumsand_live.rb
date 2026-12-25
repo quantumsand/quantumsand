@@ -6818,7 +6818,8 @@ class QuantumsandLive
       "DLR-RM/rl-trained-agents",
       "DLR-RM/rl-baselines3-zoo",
       "DLR-RM/3DObjectTracking",
-      "DLR-RM/AugmentedAutoencoder"
+      "DLR-RM/AugmentedAutoencoder",
+      "balancap/SSD-Tensorflow"
     ]
 
     @git_repos_github_lfs = [
