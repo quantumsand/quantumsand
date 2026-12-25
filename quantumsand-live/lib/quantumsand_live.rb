@@ -6823,7 +6823,8 @@ class QuantumsandLive
       "fizyr/keras-retinanet",
       "fizyr/keras-retinanet-test-data",
       "naisy/train_ssd_mobilenet",
-      "thodan/sixd_toolkit"
+      "thodan/sixd_toolkit",
+      "thodan/t-less_toolkit"
     ]
 
     @git_repos_github_lfs = [
