@@ -6813,7 +6813,8 @@ class QuantumsandLive
       "jaem-seo/KSTAR_tokamak_simulator",
       "jaem-seo/AI_tokamak_control",
       "DLR-RM/stable-baselines3",
-      "DLR-RM/RAFCON"
+      "DLR-RM/RAFCON",
+      "DLR-RM/BlenderProc"
     ]
 
     @git_repos_github_lfs = [
