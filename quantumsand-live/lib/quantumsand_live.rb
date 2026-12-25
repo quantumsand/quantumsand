@@ -6809,7 +6809,8 @@ class QuantumsandLive
       "cap-std/cap-std",
       "lucab/memfd-rs",
       "main--/rust-timerfd",
-      "sunfishcode/io-streams"
+      "sunfishcode/io-streams",
+      "jaem-seo/KSTAR_tokamak_simulator"
     ]
 
     @git_repos_github_lfs = [
