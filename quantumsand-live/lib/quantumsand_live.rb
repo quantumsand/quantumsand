@@ -6814,7 +6814,8 @@ class QuantumsandLive
       "jaem-seo/AI_tokamak_control",
       "DLR-RM/stable-baselines3",
       "DLR-RM/RAFCON",
-      "DLR-RM/BlenderProc"
+      "DLR-RM/BlenderProc",
+      "DLR-RM/rl-trained-agents"
     ]
 
     @git_repos_github_lfs = [
