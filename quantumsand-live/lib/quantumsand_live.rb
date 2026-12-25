@@ -6819,7 +6819,8 @@ class QuantumsandLive
       "DLR-RM/rl-baselines3-zoo",
       "DLR-RM/3DObjectTracking",
       "DLR-RM/AugmentedAutoencoder",
-      "balancap/SSD-Tensorflow"
+      "balancap/SSD-Tensorflow",
+      "fizyr/keras-retinanet"
     ]
 
     @git_repos_github_lfs = [
