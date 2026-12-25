@@ -6817,7 +6817,8 @@ class QuantumsandLive
       "DLR-RM/BlenderProc",
       "DLR-RM/rl-trained-agents",
       "DLR-RM/rl-baselines3-zoo",
-      "DLR-RM/3DObjectTracking"
+      "DLR-RM/3DObjectTracking",
+      "DLR-RM/AugmentedAutoencoder"
     ]
 
     @git_repos_github_lfs = [
