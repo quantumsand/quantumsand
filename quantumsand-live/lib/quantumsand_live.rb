@@ -6824,7 +6824,8 @@ class QuantumsandLive
       "fizyr/keras-retinanet-test-data",
       "naisy/train_ssd_mobilenet",
       "thodan/sixd_toolkit",
-      "thodan/t-less_toolkit"
+      "thodan/t-less_toolkit",
+      "Stable-Baselines-Team/stable-baselines3-contrib"
     ]
 
     @git_repos_github_lfs = [
