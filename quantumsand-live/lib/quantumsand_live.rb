@@ -6821,7 +6821,8 @@ class QuantumsandLive
       "DLR-RM/AugmentedAutoencoder",
       "balancap/SSD-Tensorflow",
       "fizyr/keras-retinanet",
-      "fizyr/keras-retinanet-test-data"
+      "fizyr/keras-retinanet-test-data",
+      "naisy/train_ssd_mobilenet"
     ]
 
     @git_repos_github_lfs = [
