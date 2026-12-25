@@ -29,6 +29,7 @@ This will include:
 * [SQLAlchemy](/quantumsand-project-templates/quantumsand-project-templates-sqlalchemy/)
 * [NumPy](/quantumsand-project-templates/quantumsand-project-templates-numpy/)
 * bpy (Blender as a Python module)
+* BlenderProc (procedural Blender pipeline for photorealistic training image generation)
 * sagemath
 * pytest
 * tch-rs (Rust bindings for the C++ api of PyTorch)
