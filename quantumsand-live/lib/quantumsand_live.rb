@@ -10362,7 +10362,8 @@ class QuantumsandLive
       "app-cdr/dvd+rw-tools",
       "sys-fs/udftools",
       "net-misc/memcached",
-      "sys-fs/bcachefs-tools"
+      "sys-fs/bcachefs-tools",
+      "sys-apps/hw-probe"
     ]
 
     gentoo_emerge_packages_x86_64_intel = [
