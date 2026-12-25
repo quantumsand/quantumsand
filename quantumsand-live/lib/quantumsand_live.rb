@@ -6815,7 +6815,8 @@ class QuantumsandLive
       "DLR-RM/stable-baselines3",
       "DLR-RM/RAFCON",
       "DLR-RM/BlenderProc",
-      "DLR-RM/rl-trained-agents"
+      "DLR-RM/rl-trained-agents",
+      "DLR-RM/rl-baselines3-zoo"
     ]
 
     @git_repos_github_lfs = [
