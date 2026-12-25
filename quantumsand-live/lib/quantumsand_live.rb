@@ -6822,7 +6822,8 @@ class QuantumsandLive
       "balancap/SSD-Tensorflow",
       "fizyr/keras-retinanet",
       "fizyr/keras-retinanet-test-data",
-      "naisy/train_ssd_mobilenet"
+      "naisy/train_ssd_mobilenet",
+      "thodan/sixd_toolkit"
     ]
 
     @git_repos_github_lfs = [
