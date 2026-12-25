@@ -6825,7 +6825,8 @@ class QuantumsandLive
       "naisy/train_ssd_mobilenet",
       "thodan/sixd_toolkit",
       "thodan/t-less_toolkit",
-      "Stable-Baselines-Team/stable-baselines3-contrib"
+      "Stable-Baselines-Team/stable-baselines3-contrib",
+      "linuxhw/hw-probe"
     ]
 
     @git_repos_github_lfs = [
