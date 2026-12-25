@@ -6812,7 +6812,8 @@ class QuantumsandLive
       "sunfishcode/io-streams",
       "jaem-seo/KSTAR_tokamak_simulator",
       "jaem-seo/AI_tokamak_control",
-      "DLR-RM/stable-baselines3"
+      "DLR-RM/stable-baselines3",
+      "DLR-RM/RAFCON"
     ]
 
     @git_repos_github_lfs = [
