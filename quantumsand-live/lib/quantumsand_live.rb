@@ -6830,7 +6830,8 @@ class QuantumsandLive
       "linuxhw/SMART",
       "apitrace/apitrace",
       "apitrace/gltrim-tests",
-      "microsoft/DirectXMath"
+      "microsoft/DirectXMath",
+      "microsoft/detours"
     ]
 
     @git_repos_github_lfs = [
