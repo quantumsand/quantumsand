@@ -6828,7 +6828,8 @@ class QuantumsandLive
       "Stable-Baselines-Team/stable-baselines3-contrib",
       "linuxhw/hw-probe",
       "linuxhw/SMART",
-      "apitrace/apitrace"
+      "apitrace/apitrace",
+      "apitrace/gltrim-tests"
     ]
 
     @git_repos_github_lfs = [
