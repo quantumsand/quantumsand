@@ -6827,7 +6827,8 @@ class QuantumsandLive
       "thodan/t-less_toolkit",
       "Stable-Baselines-Team/stable-baselines3-contrib",
       "linuxhw/hw-probe",
-      "linuxhw/SMART"
+      "linuxhw/SMART",
+      "apitrace/apitrace"
     ]
 
     @git_repos_github_lfs = [
