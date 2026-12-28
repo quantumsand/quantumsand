@@ -38,7 +38,6 @@ export default function Peers() {
             {"It is highly recommended to keep your device connected to its power adapter when syncing/updating \
             Quantum Sand via decentralised peer-to-peer Quantum Sand Sync."}
           </Typography>
-
         </AccordionDetails>
       </Accordion>
 
