@@ -6831,7 +6831,8 @@ class QuantumsandLive
       "apitrace/apitrace",
       "apitrace/gltrim-tests",
       "microsoft/DirectXMath",
-      "microsoft/detours"
+      "microsoft/detours",
+      "Yubico/libfido2"
     ]
 
     @git_repos_github_lfs = [
