@@ -4,6 +4,9 @@ import AccordionSummary from '@mui/material/AccordionSummary';
 import AccordionDetails from '@mui/material/AccordionDetails';
 import Typography from '@mui/material/Typography';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import Box from '@mui/material/Box';
+import Stack from '@mui/material/Stack';
+import Button from '@mui/material/Button';
 import { Workbook } from '@fortune-sheet/react'
 import "@fortune-sheet/react/dist/index.css"
 
@@ -21,10 +24,21 @@ export default function Peers() {
           <Typography component="span">Sync</Typography>
         </AccordionSummary>
         <AccordionDetails>
+          <Box sx={{ paddingTop: 2, paddingBottom: 2 }}>
+            <Stack direction="row" spacing={2}>
+              <Button variant="contained" color="success">
+                Sync Now
+              </Button>
+              <Button variant="outlined" color="error">
+                Stop
+              </Button>
+            </Stack>
+          </Box>
           <Typography component="span">
             {"It is highly recommended to keep your device connected to its power adapter when syncing/updating \
             Quantum Sand via decentralised peer-to-peer Quantum Sand Sync."}
           </Typography>
+
         </AccordionDetails>
       </Accordion>
 
