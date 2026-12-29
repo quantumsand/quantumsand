@@ -50,7 +50,7 @@ export default function Peers() {
 
   return (
     <div className="peers">
-      <Accordion>
+      <Accordion defaultExpanded>
         <AccordionSummary
           expandIcon={<ExpandMoreIcon />}
           aria-controls="sync-content"
