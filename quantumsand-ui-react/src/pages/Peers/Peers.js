@@ -22,6 +22,14 @@ import "./Peers.css";
 
 export default function Peers() {
 
+  const syncNow = () => {
+    console.log("Sync Now");
+  }
+
+  const stopSync = () => {
+    console.log("Stop Sync");
+  }
+
   const term = new Terminal({
     cursorBlink: true,
     scrollback: 10000,
@@ -61,10 +69,12 @@ export default function Peers() {
         <AccordionDetails>
           <Box sx={{ paddingTop: 2, paddingBottom: 2 }}>
             <Stack direction="row" spacing={2}>
-              <Button variant="contained" color="success">
+              <Button variant="contained" color="success"
+                      onClick={() => { syncNow(); }}>
                 Sync Now
               </Button>
-              <Button variant="outlined" color="error">
+              <Button variant="outlined" color="error"
+                      onClick={() => { stopSync(); }}>
                 Stop
               </Button>
             </Stack>
