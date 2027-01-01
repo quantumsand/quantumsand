@@ -6833,7 +6833,8 @@ class QuantumsandLive
       "microsoft/DirectXMath",
       "microsoft/detours",
       "Yubico/libfido2",
-      "nvpro-samples/vk_video_samples"
+      "nvpro-samples/vk_video_samples",
+      "felix86-emu/felix86"
     ]
 
     @git_repos_github_lfs = [
